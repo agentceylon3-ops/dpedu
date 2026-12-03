@@ -1109,6 +1109,159 @@ body {
 
 
 
+/*time*/
+/* ================= AGENDA / NAKATH SECTION ================= */
+.agenda-section {
+    width: 100%;
+    padding: 48px 16px 56px;
+    background: #fffaf2;
+    border-top: 1px solid #fed7aa;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.agenda-card {
+    max-width: 860px;
+    width: 100%;
+    background: #ffffff;
+    border: 1.5px solid #e2e8f0;
+    border-top: 4px solid #ea580c;
+    border-radius: 18px;
+    padding: 30px 22px;
+    color: #0f172a;
+    box-shadow: 0 12px 28px rgba(15, 23, 42, 0.06);
+}
+
+.agenda-badge {
+    display: inline-block;
+    font-family: 'Noto Sans Sinhala', sans-serif;
+    font-size: 0.85rem;
+    font-weight: 700;
+    color: #c2410c;
+    background: #ffedd5;
+    border: 1px solid #fed7aa;
+    padding: 4px 14px;
+    border-radius: 999px;
+    margin-bottom: 10px;
+}
+
+.agenda-title {
+    font-family: 'Noto Serif Sinhala', serif;
+    font-size: clamp(1.45rem, 3.8vw, 2.2rem);
+    font-weight: 700;
+    color: #0f172a;
+    margin-bottom: 8px;
+    line-height: 1.4;
+}
+
+.agenda-subtitle {
+    font-family: 'Noto Sans Sinhala', sans-serif;
+    font-size: clamp(0.9rem, 2.2vw, 1.05rem);
+    color: #475569;
+    margin: 0 auto 24px;
+    max-width: 580px;
+    line-height: 1.6;
+}
+
+.agenda-list {
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    text-align: left;
+}
+
+.agenda-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 14px;
+    padding: 13px 16px;
+    background: #f8fafc;
+    border: 1px solid #e2e8f0;
+    border-left: 4px solid #f59e0b;
+    border-radius: 12px;
+    transition: transform 0.2s ease, border-color 0.2s ease, background-color 0.2s ease;
+}
+
+.agenda-item:hover {
+    transform: translateX(3px);
+    background: #fffbeb;
+    border-color: #fcd34d;
+    border-left-color: #ea580c;
+}
+
+.agenda-left {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    flex: 1;
+}
+
+.agenda-num {
+    flex-shrink: 0;
+    min-width: 34px;
+    height: 34px;
+    border-radius: 9px;
+    background: linear-gradient(135deg, #ea580c, #d97706);
+    color: #ffffff;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-size: 0.88rem;
+    font-weight: 800;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.agenda-name {
+    font-family: 'Noto Sans Sinhala', sans-serif;
+    font-size: clamp(0.92rem, 2.2vw, 1.06rem);
+    font-weight: 600;
+    color: #1e293b;
+    line-height: 1.55;
+    padding-top: 4px;
+}
+
+.agenda-time {
+    flex-shrink: 0;
+    font-family: 'Noto Sans Sinhala', sans-serif;
+    font-size: clamp(0.85rem, 2vw, 0.98rem);
+    font-weight: 700;
+    color: #9a3412;
+    background: #ffedd5;
+    border: 1px solid #fdba74;
+    padding: 6px 12px;
+    border-radius: 999px;
+    white-space: nowrap;
+}
+
+/* Mobile Responsive */
+@media (max-width: 600px) {
+    .agenda-section {
+        padding: 36px 12px 48px;
+    }
+
+    .agenda-card {
+        padding: 20px 12px;
+        border-radius: 15px;
+    }
+
+    .agenda-item {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 8px;
+        padding: 12px;
+    }
+
+    .agenda-time {
+        align-self: flex-end;
+        font-size: 0.84rem;
+        padding: 5px 11px;
+    }
+}
+
+
 
     </style>
 </head>
@@ -1308,6 +1461,188 @@ body {
             </div>
         </section>
 
+        <!-- Event Agenda / Nakath Section (With Times) -->
+        <section class="agenda-section" id="event-agenda">
+            <div class="agenda-card">
+                <span class="agenda-badge">උත්සව කාලසටහන</span>
+                <h2 class="agenda-title">න්‍යාය පත්‍රය</h2>
+                <p class="agenda-subtitle">
+                    සෑම අංගයක්ම පැවැත්වෙන නියමිත වේලාවන් පහතින් දැක්වේ.
+                </p>
+
+                <ul class="agenda-list">
+                    <li class="agenda-item">
+                        <div class="agenda-left">
+                            <span class="agenda-num">01</span>
+                            <span class="agenda-name">අසුන් ගැන්වීම</span>
+                        </div>
+                        <span class="agenda-time">ප.ව. 1.30 සිට</span>
+                    </li>
+
+                    <li class="agenda-item">
+                        <div class="agenda-left">
+                            <span class="agenda-num">02</span>
+                            <span class="agenda-name">ආරාධිත අමුත්තන් කැඳවාගෙන ඒම</span>
+                        </div>
+                        <span class="agenda-time">ප.ව. 2.00</span>
+                    </li>
+
+                    <li class="agenda-item">
+                        <div class="agenda-left">
+                            <span class="agenda-num">03</span>
+                            <span class="agenda-name">ධජ එසවීම</span>
+                        </div>
+                        <span class="agenda-time">ප.ව. 2.05</span>
+                    </li>
+
+                    <li class="agenda-item">
+                        <div class="agenda-left">
+                            <span class="agenda-num">04</span>
+                            <span class="agenda-name">ජාතික ගීය හා දහම් පාසල් ගීතය ගායනය</span>
+                        </div>
+                        <span class="agenda-time">ප.ව. 2.10</span>
+                    </li>
+
+                    <li class="agenda-item">
+                        <div class="agenda-left">
+                            <span class="agenda-num">05</span>
+                            <span class="agenda-name">පන්සිල් සමාදන් වීම</span>
+                        </div>
+                        <span class="agenda-time">ප.ව. 2.15</span>
+                    </li>
+
+                    <li class="agenda-item">
+                        <div class="agenda-left">
+                            <span class="agenda-num">06</span>
+                            <span class="agenda-name">පොල්තෙල් පහන් දැල්වීම</span>
+                        </div>
+                        <span class="agenda-time">ප.ව. 2.20</span>
+                    </li>
+
+                    <li class="agenda-item">
+                        <div class="agenda-left">
+                            <span class="agenda-num">07</span>
+                            <span class="agenda-name">පූජා නර්තනය</span>
+                        </div>
+                        <span class="agenda-time">ප.ව. 2.30</span>
+                    </li>
+
+                    <li class="agenda-item">
+                        <div class="agenda-left">
+                            <span class="agenda-num">08</span>
+                            <span class="agenda-name">පිළිගැනීමේ කතාව</span>
+                        </div>
+                        <span class="agenda-time">ප.ව. 2.35</span>
+                    </li>
+
+                    <li class="agenda-item">
+                        <div class="agenda-left">
+                            <span class="agenda-num">09</span>
+                            <span class="agenda-name">දහම් පාසල් තේමා ගීතය ගායනය</span>
+                        </div>
+                        <span class="agenda-time">ප.ව. 2.40</span>
+                    </li>
+
+                    <li class="agenda-item">
+                        <div class="agenda-left">
+                            <span class="agenda-num">10</span>
+                            <span class="agenda-name">අනුශාසනා දේශනය</span>
+                        </div>
+                        <span class="agenda-time">ප.ව. 2.45</span>
+                    </li>
+
+                    <li class="agenda-item">
+                        <div class="agenda-left">
+                            <span class="agenda-num">11</span>
+                            <span class="agenda-name">After A/L Web Design & Full Stack programming පාඨමාලාවේ සහතිකපත් ප්‍රදානය</span>
+                        </div>
+                        <span class="agenda-time">ප.ව. 2.55</span>
+                    </li>
+
+                    <li class="agenda-item">
+                        <div class="agenda-left">
+                            <span class="agenda-num">12</span>
+                            <span class="agenda-name">DP Education තේමා ගීතය ගායනය</span>
+                        </div>
+                        <span class="agenda-time">ප.ව. 3.10</span>
+                    </li>
+
+                    <li class="agenda-item">
+                        <div class="agenda-left">
+                            <span class="agenda-num">13</span>
+                            <span class="agenda-name">ආරාධිත දේශනය(ලමඟෙහුමි කළමනාකාරිණී සඳුනිකා වනිගරත්න මහත්මිය)</span>
+                        </div>
+                        <span class="agenda-time">ප.ව. 3.15</span>
+                    </li>
+
+                    <li class="agenda-item">
+                        <div class="agenda-left">
+                            <span class="agenda-num">14</span>
+                            <span class="agenda-name">DP Coding පාඨමාලාවේ සහතිකපත් ප්‍රදානය</span>
+                        </div>
+                        <span class="agenda-time">ප.ව. 4.00</span>
+                    </li>
+
+                    <li class="agenda-item">
+                        <div class="agenda-left">
+                            <span class="agenda-num">15</span>
+                            <span class="agenda-name">නර්තනාංගය (සිදුහත් නර්තනාචාර්ය ප්‍රබෝධ සඳදීප ගමගේ)</span>
+                        </div>
+                        <span class="agenda-time">ප.ව. 4.15</span>
+                    </li>
+
+                    <li class="agenda-item">
+                        <div class="agenda-left">
+                            <span class="agenda-num">16</span>
+                            <span class="agenda-name">6-8 දහම් පාසල් ත්‍යාග හා සහතිකපත් ප්‍රදානය</span>
+                        </div>
+                        <span class="agenda-time">ප.ව. 4.20</span>
+                    </li>
+
+                    <li class="agenda-item">
+                        <div class="agenda-left">
+                            <span class="agenda-num">17</span>
+                            <span class="agenda-name">ගායනය (ඩී.එල්.එස් චන්දුප - 09 ශ්‍රේණිය)</span>
+                        </div>
+                        <span class="agenda-time">ප.ව. 4.35</span>
+                    </li>
+
+                    <li class="agenda-item">
+                        <div class="agenda-left">
+                            <span class="agenda-num">18</span>
+                            <span class="agenda-name">9-10 දහම් පාසල් ත්‍යාග හා සහතිකපත් ප්‍රදානය</span>
+                        </div>
+                        <span class="agenda-time">ප.ව. 4.40</span>
+                    </li>
+
+                    <li class="agenda-item">
+                        <div class="agenda-left">
+                            <span class="agenda-num">19</span>
+                            <span class="agenda-name">දිනපතා පැමිණීම හා මල් ගෙන ඒම ත්‍යාග ප්‍රදානය</span>
+                        </div>
+                        <span class="agenda-time">ප.ව. 4.55</span>
+                    </li>
+
+                    <li class="agenda-item">
+                        <div class="agenda-left">
+                            <span class="agenda-num">20</span>
+                            <span class="agenda-name">ස්තූති කතාව</span>
+                        </div>
+                        <span class="agenda-time">ප.ව. 5.00</span>
+                    </li>
+
+                    <li class="agenda-item">
+                        <div class="agenda-left">
+                            <span class="agenda-num">21</span>
+                            <span class="agenda-name">නිමාව</span>
+                        </div>
+                        <span class="agenda-time">ප.ව. 5.05</span>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+
 
         <!-- Contact Section (White Theme - 2 WhatsApp Numbers) -->
         <section class="contact-section" id="contact-info">
@@ -1342,7 +1677,7 @@ body {
             <div class="footer-organizers">
                 <span class="footer-badge">සංවිධානය</span>
                 <h3 class="footer-org-title">
-                    ර/සිරි සිදුහත් දහම් පාසල සහ පැල්මඩුල්ල ඩීපී අයි ටී කැම්පස්
+                    ර/සිරි සිදුහත් දහම් පාසල <br> සහ <br> පැල්මඩුල්ල ඩීපී අයි ටී කැම්පස්
                 </h3>
                 <p class="footer-event-sub">
                     ත්‍යාග හා සහතික ප්‍රදානෝත්සවය 2026
